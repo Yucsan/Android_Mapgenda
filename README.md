@@ -1,5 +1,7 @@
 # 🗺️ Mapgenda
 
+[English version](README.en.md)
+
 Aplicación móvil de turismo personalizado que permite a los usuarios encontrar lugares de interés cercanos según sus preferencias, guardar favoritos y acceder a ellos sin conexión. Gracias a la integración con Google Maps y otros servicios de geolocalización, ofrece una experiencia de exploración intuitiva, visual y optimizada para usuarios en movimiento.
 
 ---
