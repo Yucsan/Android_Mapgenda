@@ -86,5 +86,10 @@ Puedes consultar la documentación detallada del proyecto aquí:
 
 1. **Clona el repositorio**:
    ```bash
-   git clone https://github.com/tu-usuario/Android_Mapgenda.git
+   git clone https://github.com/Yucsan/Android_Mapgenda.git
    cd Android_Mapgenda
+   ```
+
+2. **Abre el proyecto** en Android Studio y espera a que sincronice Gradle.
+3. **Configura tu clave** de Google en `Secrets.kt` y tus propios servicios. No subas claves reales a Git.
+4. **Ejecútalo** en un dispositivo o emulador.
