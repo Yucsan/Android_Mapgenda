@@ -2,6 +2,8 @@
 
 [English version](README.en.md)
 
+> Este repositorio contiene **solo la app Android (frontend)**. El backend (API REST en Java con Spring Boot) está en otro repositorio: [Mapgenda_Backend](https://github.com/Yucsan/Mapgenda_Backend).
+
 Aplicación móvil de turismo personalizado que permite a los usuarios encontrar lugares de interés cercanos según sus preferencias, guardar favoritos y acceder a ellos sin conexión. Gracias a la integración con Google Maps y otros servicios de geolocalización, ofrece una experiencia de exploración intuitiva, visual y optimizada para usuarios en movimiento.
 
 ---
@@ -22,7 +24,7 @@ Aplicación móvil de turismo personalizado que permite a los usuarios encontrar
 - Guardado de lugares con acceso offline
 - Autenticación con Google Sign-In
 - Gestión de imágenes en la nube con Cloudinary
-- Conexión con ApiRest Mapgenda_Backend
+- Conexión con la API REST [Mapgenda_Backend](https://github.com/Yucsan/Mapgenda_Backend)
 
 ---
 
